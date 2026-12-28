@@ -1,0 +1,6 @@
+{
+  "name": "Meghna Guard",
+  "description": "Interactive 3D orbital debris collision-avoidance simulator and fuel-safe decision tool built for Meghna-Sat 1 (CDM-2026-884) at the 3rd BSCF National Astronomy Camp-26.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
